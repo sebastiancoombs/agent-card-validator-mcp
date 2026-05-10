@@ -1,0 +1,18 @@
+{
+  "name": "@money-tree/agent-card-validator-mcp",
+  "version": "0.1.0",
+  "description": "x402 MCP that audits + lints any service's discovery surfaces (agent-card.json, ai-plugin.json, openapi, mcp.json, agent-discovery). Pay-per-call USDC on Base.",
+  "private": true,
+  "type": "module",
+  "main": "src/worker.js",
+  "scripts": {
+    "wrangler:dev": "wrangler dev",
+    "wrangler:deploy": "wrangler deploy",
+    "wrangler:dry-run": "wrangler deploy --dry-run --outdir=.wrangler-dryrun"
+  },
+  "dependencies": {
+    "@coinbase/x402": "^2.1.0",
+    "hono": "^4.6.0",
+    "x402-hono": "^1.2.0"
+  }
+}
